@@ -34,7 +34,7 @@ export function ProjectRows({ projects }: { projects: Project[] }) {
         }
         const enter = (e: Event) => {
           const row = e.currentTarget as HTMLElement
-          c.style.background = row.dataset.tone ?? '#1f1f1d'
+          c.style.background = row.dataset.image ? `linear-gradient(to top, rgba(0,0,0,.65), rgba(0,0,0,.05)), url(${row.dataset.image}) center / cover, ${row.dataset.tone ?? '#1f1f1d'}` : (row.dataset.tone ?? '#1f1f1d')
           if (title.current) title.current.textContent = row.dataset.title ?? ''
           if (kind.current) kind.current.textContent = row.dataset.kind ?? ''
           gsap.to(c, { clipPath: 'inset(0% 0% 0% 0% round 20px)', duration: 0.6, ease: 'expo.out', overwrite: 'auto' })
@@ -66,6 +66,7 @@ export function ProjectRows({ projects }: { projects: Project[] }) {
           href={`/work/${p.slug}`}
           data-row
           data-tone={p.tone}
+          data-image={p.image}
           data-title={p.title}
           data-kind={p.kind}
           data-goal="case_open"

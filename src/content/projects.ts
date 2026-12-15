@@ -1,15 +1,16 @@
-// pcstrela — реальный кейс (согласие клиента на показ нужно подтвердить); Keystone — тестовый проект без заказчика
+// Реальные клиентские работы — без пометки «демо» (согласие клиента на показ нужно подтвердить); «демо» — проекты без заказчика.
+// Года у работ из портфолио нет, поэтому year необязателен: не выдумываем.
 export type Project = {
   slug: string
   title: string
   kind: string
-  year: string
+  year?: string
   tone: string
   task?: string
   solution?: string
   stack?: string[]
   url?: string
-  /** Скриншот кейса (public/...). Пока нет — блок с изображением не показывается. */
+  /** Скриншот кейса (public/...). Если нет — блок с изображением не показывается. */
   image?: string
   results?: { value: string; label: string }[]
 }
@@ -26,6 +27,62 @@ export const projects: Project[] = [
     stack: ['Next.js', 'Payload CMS', 'PostgreSQL', 'Docker'],
     // метрики «до/после» добавим, когда будут реальные цифры (заявки, поведение посетителей) и согласие клиента
     results: [{ value: '7', label: 'направлений в каталоге' }],
+  },
+  {
+    slug: 'royal-snow',
+    title: 'Royal Snow',
+    kind: 'Сайт клининга · уборка снега',
+    tone: '#1d2b4a',
+    url: 'https://royalsnow.ru',
+    image: '/work/royal-snow.jpg',
+  },
+  {
+    slug: 'ibragimov-clinic',
+    title: 'Ibragimov Clinic',
+    kind: 'Сайт стоматологии · Москва',
+    tone: '#2a2350',
+    url: 'https://ibragimov-clinic.vercel.app/',
+    image: '/work/ibragimov-clinic.jpg',
+  },
+  {
+    slug: 'veresk',
+    title: 'Вереск',
+    kind: 'Сайт стоматологии · демо',
+    tone: '#0f3b3a',
+    url: 'https://ortus-flax.vercel.app/',
+    image: '/work/veresk.jpg',
+  },
+  {
+    slug: 'nova-auto',
+    title: 'Nova auto',
+    kind: 'Сайт автостудии · демо',
+    tone: '#3a1f1f',
+    url: 'https://wow-auto-kovagor.vercel.app/',
+    image: '/work/nova-auto.jpg',
+  },
+  {
+    slug: 'arktrass',
+    title: 'Арктрасс',
+    kind: 'Сайт производства · демо',
+    tone: '#222831',
+    url: 'https://mdmt.vercel.app/',
+    image: '/work/arktrass.jpg',
+  },
+  {
+    slug: 'zavod',
+    title: 'Заводь',
+    kind: 'Сайт ветклиники · демо',
+    tone: '#1f3a33',
+    url: 'https://mdmtru.vercel.app/',
+    image: '/work/zavod.jpg',
+  },
+  {
+    slug: 'nordwerk',
+    title: 'Nordwerk',
+    kind: 'Сайт автосервиса BMW · демо',
+    tone: '#1b2233',
+    url: 'https://mirikom.vercel.app/',
+    image: '/work/nordwerk.jpg',
   },
   {
     slug: 'keystone',
@@ -45,7 +102,8 @@ export const projects: Project[] = [
     tone: '#2f3a44',
     task: 'Пример сайта частной клиники: человек должен быстро понять, какие услуги есть, и записаться на приём без звонка.',
     solution: 'Сайт с понятным списком услуг, блоком о клинике и онлайн-записью. Заявка приходит администратору в Telegram, и ответить можно сразу из чата. Учебный проект без реального заказчика.',
-    url: 'https://pravlech.vercel.app',
+    url: 'https://pravlech.vercel.app/',
+    image: '/work/yasny-priem.jpg',
   },
 ]
 

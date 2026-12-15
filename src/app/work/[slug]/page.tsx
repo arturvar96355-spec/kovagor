@@ -29,14 +29,14 @@ export default async function CasePage({ params }: Props) {
       <Header />
       <main id="top" className="pt-36">
         <section className="container-x">
-          <p className="mb-8 text-xs uppercase tracking-[0.35em] text-mute">{p.kind} · {p.year}</p>
+          <p className="mb-8 text-xs uppercase tracking-[0.35em] text-mute">{p.kind}{p.year ? ` · ${p.year}` : ''}</p>
           <SplitReveal as="h1" className="font-display text-[clamp(3rem,10vw,10rem)] leading-[0.95]">{p.title}</SplitReveal>
         </section>
 
         {p.image && (
           <div className="container-x mt-16">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={p.image} alt={p.title} className="w-full rounded-3xl" />
+            <img src={p.image} alt={`${p.title}: ${p.kind}`} className="w-full rounded-3xl border border-line" />
           </div>
         )}
 
