@@ -34,9 +34,9 @@ export default async function CasePage({ params }: Props) {
         </section>
 
         {p.image && (
-          <div className="container-x mt-16">
+          <div className="container-x mt-12">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={p.image} alt={`${p.title}: ${p.kind}`} className="w-full rounded-3xl border border-line" />
+            <img src={p.image} alt={`${p.title}: ${p.kind}`} className="w-full max-w-[460px] rounded-2xl border border-line shadow-[0_24px_60px_-30px_rgba(31,31,29,.4)]" />
           </div>
         )}
 
