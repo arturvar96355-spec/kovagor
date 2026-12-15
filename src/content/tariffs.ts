@@ -1,9 +1,9 @@
 // TODO(content): состав тарифов — черновик; цены утверждены: все указываются «от»
 export const tariffs = [
-  { id: 'landing', name: 'Лендинг', from: 5000, term: '1–2 недели', featured: false,
+  { id: 'landing', name: 'Лендинг', from: 15000, term: '1–2 недели', featured: false,
     items: ['1–3 экрана-страницы', 'Дизайн и адаптив', 'Форма заявки + Telegram', 'Базовые анимации', 'Деплой и домен'] },
-  { id: 'studio', name: 'Сайт-студия', from: 15000, term: '2–4 недели', featured: true,
+  { id: 'studio', name: 'Сайт-студия', from: 30000, term: '2–4 недели', featured: true,
     items: ['5–10 страниц', 'Авторский дизайн', 'Скролл-анимации GSAP', 'SEO и аналитика', 'Портфолио/блог', 'Страницы политики и cookie (шаблоны под вашу компанию)'] },
-  { id: 'flagship', name: 'Эталон', from: 30000, term: 'от 4 недель', featured: false,
+  { id: 'flagship', name: 'Эталон', from: 50000, term: 'от 4 недель', featured: false,
     items: ['Уникальная концепция', '3D / видео-скролл сцены', 'CMS и личный кабинет', 'Интеграции и CRM', 'Поддержка 3 месяца'] },
 ] as const

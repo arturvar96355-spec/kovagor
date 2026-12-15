@@ -15,9 +15,9 @@ const API = (env, method, body) =>
   }).then((r) => r.json())
 
 const TARIFFS = {
-  landing: 'Лендинг (от 5 000 ₽)',
-  studio: 'Сайт-студия (от 15 000 ₽)',
-  flagship: 'Эталон (от 30 000 ₽)',
+  landing: 'Лендинг (от 15 000 ₽)',
+  studio: 'Сайт-студия (от 30 000 ₽)',
+  flagship: 'Эталон (от 50 000 ₽)',
 }
 
 const LEAD_RE = /^lead_\d{1,9}_[A-Za-z0-9_-]{12}$/
