@@ -6,7 +6,7 @@ import { gsap, ease, registerGsap, NO_REDUCED_MOTION } from '@/lib/animation'
 import { SplitReveal } from './split-reveal'
 
 /** Заголовок секции: номер и подпись, линия «прорисовывается» на всю ширину, крупный заголовок выезжает из-под маски. */
-export function SectionHead({ index, label, title, dark = false }: { index: string; label: string; title: string; dark?: boolean }) {
+export function SectionHead({ index, label, title, dark = false, compact = false }: { index: string; label: string; title: string; dark?: boolean; compact?: boolean }) {
   const root = useRef<HTMLDivElement>(null)
 
   useGSAP(
@@ -23,13 +23,13 @@ export function SectionHead({ index, label, title, dark = false }: { index: stri
   )
 
   return (
-    <div ref={root} className="mb-16 md:mb-24">
+    <div ref={root} className={compact ? 'mb-8 md:mb-8' : 'mb-16 md:mb-24'}>
       <div className={`mb-6 flex items-center gap-5 text-xs uppercase tracking-[0.35em] ${dark ? 'text-paper/60' : 'text-mute'}`}>
         <span data-head-meta className="font-display text-base tracking-normal">{index}</span>
         <span data-head-line aria-hidden className={`h-px flex-1 ${dark ? 'bg-paper/20' : 'bg-line'}`} />
         <span data-head-meta>{label}</span>
       </div>
-      <SplitReveal as="h2" className="font-display text-[clamp(2.6rem,6vw,6rem)] leading-[1.02]">
+      <SplitReveal as="h2" className={`font-display leading-[1.02] ${compact ? 'text-[clamp(2.2rem,4.4vw,4.4rem)]' : 'text-[clamp(2.6rem,6vw,6rem)]'}`}>
         {title}
       </SplitReveal>
     </div>
