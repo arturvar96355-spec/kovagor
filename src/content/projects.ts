@@ -50,7 +50,7 @@ export const projects: Project[] = [
     title: 'Lumen Dental',
     kind: 'Сайт стоматологии · демо',
     tone: '#2a2350',
-    url: 'https://lumen-dental.vercel.app/',
+    url: 'https://ibragimov-clinic.vercel.app/',
     image: '/work/lumen-dental.jpg',
   },
   {
