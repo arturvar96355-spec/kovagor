@@ -38,20 +38,20 @@ export const projects: Project[] = [
     image: '/work/royal-snow.jpg',
   },
   {
-    slug: 'ibragimov-clinic',
-    title: 'Ibragimov Clinic',
-    kind: 'Сайт стоматологии · Москва',
-    tone: '#2a2350',
-    url: 'https://ibragimov-clinic.vercel.app/',
-    image: '/work/ibragimov-clinic.jpg',
-  },
-  {
     slug: 'veresk',
     title: 'Вереск',
     kind: 'Сайт стоматологии · демо',
     tone: '#0f3b3a',
     url: 'https://ortus-flax.vercel.app/',
     image: '/work/veresk.jpg',
+  },
+  {
+    slug: 'lumen-dental',
+    title: 'Lumen Dental',
+    kind: 'Сайт стоматологии · демо',
+    tone: '#2a2350',
+    url: 'https://lumen-dental.vercel.app/',
+    image: '/work/lumen-dental.jpg',
   },
   {
     slug: 'nova-auto',
